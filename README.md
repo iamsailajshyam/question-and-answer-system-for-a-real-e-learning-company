@@ -1,71 +1,110 @@
 
-# Codebasics Q&A: Question and Answer System Based on Google Palm LLM and Langchain for E-learning company  
 
-This is an end to end LLM project based on Google Palm and Langchain. We are building a Q&A system for an e-learning company called codebasics (website: codebasics.io). Codebasics sells data related courses and bootcamps. They have thousands of learners who uses discord server or email to ask questions. This system will provide a streamlit based user interface for students where they can ask questions and get answers. 
+## Q&A System (LLM Project)
 
-![](codebasics_q_and_a.png)
+This project is an **end-to-end Question & Answer system** built using **Google PaLM LLM and LangChain** for an e-learning platform.
 
-## Project Highlights
+The system helps students quickly get answers to their queries without waiting for human support.
 
-- Use a real CSV file of FAQs that Codebasics company is using right now. 
-- Their human staff will use this file to assist their course learners.
-- We will build an LLM based question and answer system that can reduce the workload of their human staff.
-- Students should be able to use this system to ask questions directly and get answers within seconds
+---
 
-## You will learn following,
-  - Langchain + Google Palm: LLM based Q&A
-  - Streamlit: UI
-  - Huggingface instructor embeddings: Text embeddings
-  - FAISS: Vector databse
+## 🚀 Project Overview
 
-## Installation
+* Codebasics provides **data-related courses and bootcamps**
+* Many students ask questions via **Discord or email**
+* This system automates responses using an **LLM-based chatbot**
+* Provides a **Streamlit web interface** where users can:
 
-1.Clone this repository to your local machine using:
+  * Ask questions
+  * Get instant answers
+
+---
+
+## 🔥 Key Features
+
+* Uses a **real FAQ dataset (CSV file)** from the company
+* Reduces workload of human support staff
+* Provides **instant responses to students**
+* Simple and interactive **web UI using Streamlit**
+* Stores knowledge using **vector database (FAISS)**
+
+---
+
+## 🧠 Technologies Used
+
+* **LangChain** → Connects LLM with data
+* **Google PaLM API** → Generates answers
+* **HuggingFace Instructor Embeddings** → Converts text into vectors
+* **FAISS** → Stores and retrieves embeddings efficiently
+* **Streamlit** → Builds user interface
+
+---
+
+## ⚙️ How It Works (Step-by-Step)
+
+1. Load FAQ data from CSV
+2. Convert text into embeddings
+3. Store embeddings in FAISS vector database
+4. User asks a question
+5. System finds similar questions from database
+6. LLM generates a relevant answer
+
+---
+
+## 🛠️ Setup Instructions
+
+1. Clone repository:
 
 ```bash
-  git clone https://github.com/codebasics/langchain.git
+git clone https://github.com/codebasics/langchain.git
+cd 3_project_codebasics_q_and_a
 ```
-2.Navigate to the project directory:
+
+2. Install dependencies:
 
 ```bash
-  cd 3_project_codebasics_q_and_a
+pip install -r requirements.txt
 ```
-3. Install the required dependencies using pip:
+
+3. Add API key in `.env` file:
 
 ```bash
-  pip install -r requirements.txt
+GOOGLE_API_KEY="your_api_key_here"
 ```
-4.Acquire an api key through makersuite.google.com and put it in .env file
 
-```bash
-  GOOGLE_API_KEY="your_api_key_here"
-```
-## Usage
+4. Run application:
 
-1. Run the Streamlit app by executing:
 ```bash
 streamlit run main.py
-
 ```
 
-2.The web app will open in your browser.
+---
 
-- To create a knowledebase of FAQs, click on Create Knolwedge Base button. It will take some time before knowledgebase is created so please wait.
+## 💡 Sample Questions
 
-- Once knowledge base is created you will see a directory called faiss_index in your current folder
+* Do you provide internships or EMI options?
+* Do you have a JavaScript course?
+* Should I learn Power BI or Tableau?
+* Can I use Power BI on Mac?
+* How to enable Power Pivot?
 
-- Now you are ready to ask questions. Type your question in Question box and hit Enter
+---
 
-## Sample Questions
-  - Do you guys provide internship and also do you offer EMI payments?
-  - Do you have javascript course?
-  - Should I learn power bi or tableau?
-  - I've a MAC computer. Can I use powerbi on it?
-  - I don't see power pivot. how can I enable it?
+## 📁 Project Structure
 
-## Project Structure
+* `main.py` → Streamlit app
+* `langchain_helper.py` → LLM & LangChain logic
+* `requirements.txt` → Dependencies
+* `.env` → API key
 
-- main.py: The main Streamlit application script.
-- langchain_helper.py: This has all the langchain code
-- requirements.txt: A list of required Python packages for the project.
-- .env: Configuration file for storing your Google API key.
+---
+
+## 🎯 Final Outcome
+
+* Automated student support system
+* Faster response time
+* Reduced manual workload
+* Scalable solution for e-learning platforms
+
+
+
